@@ -26,7 +26,11 @@ export class SpydusImplementation implements IImplementation {
             return result;
         }
 
-        const response = await this._client.get(`${service.spydus.url}${LIBS_URL.replace('WPAC', service.spydus.mode ?? 'WPAC')}`, { 'Cookie': 'ALLOWCOOKIES_443=1' });
+        let libsUrl = `${service.spydus.url}${LIBS_URL.replace('WPAC', service.spydus.mode ?? 'WPAC')}`;
+        if (service.spydus.catalogueReference) {
+            libsUrl = libsUrl.replace('COMB', service.spydus.catalogueReference);
+        }
+        const response = await this._client.get(libsUrl, { 'Cookie': 'ALLOWCOOKIES_443=1' });
         response.ensureSuccessful();
 
         const $ = cheerio.load(response.body);

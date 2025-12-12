@@ -8,6 +8,7 @@ import { IHttpClient } from './net/IHttpClient';
 import { SuperAgentHttpClient } from './net/SuperAgentHttpClient';
 import { ArenaV6Implementation } from './search/implementations/ArenaV6Implementation';
 import { ArenaV7Implementation } from './search/implementations/ArenaV7Implementation';
+import { ArenaV8Implementation } from './search/implementations/ArenaV8Implementation';
 import { DurhamImplementation } from './search/implementations/DurhamImplementation';
 import { EnterpriseImplementation } from './search/implementations/EnterpriseImplementation';
 import { IguanaImplementation } from './search/implementations/IguanaImplementation';
@@ -33,6 +34,7 @@ export class Client implements IClient {
         httpClient ??= new SuperAgentHttpClient();
         this._implementations['ArenaV6'] = new ArenaV6Implementation(httpClient);
         this._implementations['ArenaV7'] = new ArenaV7Implementation(httpClient);
+        this._implementations['ArenaV8'] = new ArenaV8Implementation(httpClient);
         this._implementations['Durham'] = new DurhamImplementation(httpClient);
         this._implementations['Enterprise'] = new EnterpriseImplementation(httpClient);
         this._implementations['Iguana'] = new IguanaImplementation(httpClient);

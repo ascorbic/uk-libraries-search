@@ -54,7 +54,7 @@ The following UK library services are supported by this package:
 |E08000017|[Doncaster](https://library.doncaster.gov.uk/web/arena/)|ArenaV7|
 |E10000009|[Dorset](https://www.librarieswest.org.uk/)|ArenaV7|
 |E08000027|[Dudley](https://prism.librarymanagementcloud.co.uk/dudley/)|Prism|
-|S12000006|[Dumfries and Galloway](https://dumgal.inforlib.uk/)|Iguana|
+|S12000006|[Dumfries and Galloway](https://dag.vsmarthosting.net/)|Iguana|
 |S12000042|[Dundee City](https://dundee.spydus.co.uk/)|Spydus|
 |E06000047|[Durham](https://libraryonline.durham.gov.uk/)|Durham|
 |E09000009|[Ealing](https://llc.ent.sirsidynix.net.uk/client/en_GB/ealing/)|Enterprise|
@@ -214,4 +214,4 @@ The following UK library services are supported by this package:
 |E06000014|[York City](https://cyc.sdp.sirsidynix.net.uk/client/en_GB/default/)|Enterprise|
 
 
-*Last Updated: 2024-06-09T13:41:23.866Z*
+*Last Updated: 2025-12-12T08:09:31.137Z*

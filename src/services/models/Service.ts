@@ -4,6 +4,7 @@ export class Service {
     catalogueUrl: string;
     arenaV6?: ArenaV6;
     arenaV7?: ArenaV7;
+    arenaV8?: ArenaV8;
     durham?: Durham;
     enterprise?: Enterprise;
     iguana?: Iguana;
@@ -17,6 +18,7 @@ export class Service {
     get type(): string {
         if (this.arenaV6 !== undefined) return 'ArenaV6';
         if (this.arenaV7 !== undefined) return 'ArenaV7';
+        if (this.arenaV8 !== undefined) return 'ArenaV8';
         if (this.durham !== undefined) return 'Durham';
         if (this.enterprise !== undefined) return 'Enterprise';
         if (this.iguana !== undefined) return 'Iguana';
@@ -46,6 +48,18 @@ export class ArenaV7 {
     arenaName: string;
     advancedUrl: string;
     signupUrl?: string;
+}
+
+export class ArenaV8 {
+    url: string;
+    isbnAlias?: string;
+    organisationName?: string;
+    organisationId: string;
+    arenaName: string;
+    advancedUrl: string;
+    signupUrl?: string;
+    multipleOrganisations?: boolean;
+    searchType?: string;
 }
 
 export class Durham {
@@ -88,6 +102,7 @@ export class Spydus {
     url: string;
     branches?: string[];
     mode?: string;
+    catalogueReference?: string;
 }
 
 export class Vega {
