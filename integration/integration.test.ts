@@ -36,12 +36,11 @@ const booksIgnoreList = [
 ];
 
 const allTypes: string[] = [
-    'arenaV6',
     'arenaV7',
+    'arenaV8',
     'durham',
     'enterprise',
     'iguana',
-    'kohaV20',
     'kohaV22',
     'luci',
     'prism',

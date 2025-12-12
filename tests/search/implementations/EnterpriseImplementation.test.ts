@@ -7,8 +7,10 @@ const folder = `${__dirname}/../data/enterprise`;
 const services = new Services();
 
 test.skip('Gets Libraries', async () => {
-    // Skipped: Test data (ceredigion) doesn't match updated service data (Barking and Dagenham)
-    // Ceredigion changed from Enterprise to Spydus in catalogues-library v1.3.0
+    // Skipped: Need to generate new test data for an Enterprise service
+    // Previous test service (Ceredigion) changed from Enterprise to Spydus in catalogues-library v1.3.0
+    // TODO: Generate Proxyman logs for "Barking and Dagenham" or another Enterprise service
+    // Enterprise services are tested in integration tests
     const service = 'Barking and Dagenham';
     const client = new ProxymanHttpClient(`${folder}/ceredigion-libraries.proxymanlogv2`);
     const impl = new EnterpriseImplementation(client);
@@ -18,8 +20,10 @@ test.skip('Gets Libraries', async () => {
 });
 
 test.skip('Gets Books with redirects', async () => {
-    // Skipped: Test data (ceredigion) doesn't match updated service data (Barking and Dagenham)
-    // Ceredigion changed from Enterprise to Spydus in catalogues-library v1.3.0
+    // Skipped: Need to generate new test data for an Enterprise service
+    // Previous test service (Ceredigion) changed from Enterprise to Spydus in catalogues-library v1.3.0
+    // TODO: Generate Proxyman logs for "Barking and Dagenham" or another Enterprise service
+    // Enterprise services are tested in integration tests
     const service = 'Barking and Dagenham';
     const client = new ProxymanHttpClient(`${folder}/ceredigion-search.proxymanlogv2`);
     const impl = new EnterpriseImplementation(client);
