@@ -1,16 +1,17 @@
 import * as _ from 'underscore'
-;import { 
-    ArenaV6, 
-    ArenaV7, 
-    Durham, 
-    Enterprise, 
-    Iguana, 
-    KohaV20, 
-    KohaV22, 
-    Luci, 
-    Prism, 
-    Service, 
-    Spydus, 
+;import {
+    ArenaV6,
+    ArenaV7,
+    ArenaV8,
+    Durham,
+    Enterprise,
+    Iguana,
+    KohaV20,
+    KohaV22,
+    Luci,
+    Prism,
+    Service,
+    Spydus,
     Vega } from './models/Service';
 import * as services from './services.json';
 
@@ -46,6 +47,9 @@ export class Services {
                 break;
             case 'ArenaV7':
                 result.arenaV7 = Object.assign(new ArenaV7(), service.arenaV7);
+                break;
+            case 'ArenaV8':
+                result.arenaV8 = Object.assign(new ArenaV8(), service.arenaV8);
                 break;
             case 'Durham':
                 result.durham = Object.assign(new Durham(), service.durham);

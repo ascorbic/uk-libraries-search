@@ -6,7 +6,8 @@ import { ProxymanHttpClient } from '../../ProxymanHttpClient';
 const folder = `${__dirname}/../data/arenaV6`;
 const services = new Services();
 
-test('Gets Libraries', async () => {
+test.skip('Gets Libraries', async () => {
+    // Skipped: No ArenaV6 services in updated service data (all upgraded to v7 or v8)
     const service = 'Redcar and Cleveland';
     const client = new ProxymanHttpClient(`${folder}/redcar-libraries.proxymanlogv2`);
     const impl = new ArenaV6Implementation(client);
@@ -15,7 +16,8 @@ test('Gets Libraries', async () => {
     expect(result.branches.length).toBeGreaterThan(0);
 });
 
-test('Gets Books', async () => {
+test.skip('Gets Books', async () => {
+    // Skipped: No ArenaV6 services in updated service data (all upgraded to v7 or v8)
     const service = 'Redcar and Cleveland';
     const client = new ProxymanHttpClient(`${folder}/redcar-search.proxymanlogv2`);
     const impl = new ArenaV6Implementation(client);

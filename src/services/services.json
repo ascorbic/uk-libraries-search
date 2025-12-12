@@ -18,13 +18,10 @@
 	{
 		"name": "Sir Ynys Mon - Isle of Anglesey",
 		"code": "W06000001",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/ynysmon_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/ynysmon_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://ynysmon.spydus.co.uk/",
+		"spydus": {
+			"url": "https://ynysmon.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -49,11 +46,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/barking-and-dagenham/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/barking-and-dagenham/",
-			"libraryNameFilter": "Barking and Dagenham",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"On Shelf"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Barking and Dagenham"
 		}
 	},
 	{
@@ -73,10 +70,10 @@
 		"catalogueUrl": "https://barns.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://barns.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -85,8 +82,6 @@
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Bath & North East Somerset",
 			"organisationId": "AUKLIBSWEST|1",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -98,11 +93,10 @@
 		"catalogueUrl": "https://beds-arena.culturalservices.net/web/arena/",
 		"arenaV7": {
 			"url": "https://beds-arena.culturalservices.net/web/arena/",
-			"isbnAlias": "number",
-			"organisationName": "Bedford",
 			"organisationId": "AUK000022|3",
 			"arenaName": "AUK000022",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"isbnAlias": "number"
 		}
 	},
 	{
@@ -111,10 +105,10 @@
 		"catalogueUrl": "https://arena.yourlondonlibrary.net/web/bexley/",
 		"arenaV7": {
 			"url": "https://arena.yourlondonlibrary.net/web/bexley/",
-			"isbnAlias": "number",
 			"organisationId": "AUK200102|18",
 			"arenaName": "AUK000226",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"isbnAlias": "number"
 		}
 	},
 	{
@@ -144,13 +138,10 @@
 	{
 		"name": "Blaenau Gwent",
 		"code": "W06000019",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/bgwent_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/bgwent_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://aneurin.spydus.co.uk/",
+		"spydus": {
+			"url": "https://aneurin.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -162,13 +153,11 @@
 		}
 	},
 	{
-		"name": "Bournemouth",
-		"code": "E06000028",
+		"name": "Bournemouth, Christchurch and Poole",
+		"code": "E06000058",
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Bournemouth, Christchurch & Poole",
 			"organisationId": "AUKLIBSWEST|2",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -191,7 +180,6 @@
 		"catalogueUrl": "https://bradford.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://bradford.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
 			]
@@ -203,23 +191,20 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/brent/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/brent/",
-			"libraryNameFilter": "Brent",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Brent"
 		}
 	},
 	{
 		"name": "Pen-y-bont ar Ogwr - Bridgend",
 		"code": "W06000013",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/awen_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/awen_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://awen.spydus.co.uk/",
+		"spydus": {
+			"url": "https://awen.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -236,8 +221,6 @@
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Bristol",
 			"organisationId": "AUKLIBSWEST|3",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -256,7 +239,7 @@
 	},
 	{
 		"name": "Buckinghamshire",
-		"code": "E10000002",
+		"code": "E06000060",
 		"catalogueUrl": "https://buckinghamshire.spydus.co.uk/",
 		"spydus": {
 			"url": "https://buckinghamshire.spydus.co.uk/"
@@ -273,14 +256,10 @@
 	{
 		"name": "Caerphilly",
 		"code": "W06000018",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/caer_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/caer_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"SHELVES",
-				"RESERVES"
-			]
+		"catalogueUrl": "https://caerphilly.spydus.co.uk/",
+		"spydus": {
+			"url": "https://caerphilly.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -288,8 +267,7 @@
 		"code": "E08000033",
 		"catalogueUrl": "https://calderdale.spydus.co.uk/",
 		"spydus": {
-			"url": "https://calderdale.spydus.co.uk/",
-			"mode": "OPAC"
+			"url": "https://calderdale.spydus.co.uk/"
 		}
 	},
 	{
@@ -311,26 +289,19 @@
 	{
 		"name": "Caerdydd - Cardiff",
 		"code": "W06000015",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/card_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/card_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"SHELVES",
-				"RESERVES"
-			]
+		"catalogueUrl": "https://cardiff.spydus.co.uk/",
+		"spydus": {
+			"url": "https://cardiff.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
 		"name": "Sir Gaerfyrddin - Carmarthenshire",
 		"code": "W06000010",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/carm_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/carm_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://carmarthenshire.spydus.co.uk/",
+		"spydus": {
+			"url": "https://carmarthenshire.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -339,31 +310,27 @@
 		"catalogueUrl": "https://beds-arena.culturalservices.net/web/arena/",
 		"arenaV7": {
 			"url": "https://beds-arena.culturalservices.net/web/arena/",
-			"isbnAlias": "number",
-			"organisationName": "Central",
 			"organisationId": "AUK000022|1",
 			"arenaName": "AUK000022",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"organisationName": "Central",
+			"isbnAlias": "number"
 		}
 	},
 	{
 		"name": "Sir Ceredigion - Ceredigion",
 		"code": "W06000008",
-		"catalogueUrl": "https://libraries.ceredigion.gov.uk/client/en_GB/cer_en/",
-		"enterprise": {
-			"url": "https://libraries.ceredigion.gov.uk/client/en_GB/cer_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"SHELVES",
-				"RESERVES"
-			]
+		"catalogueUrl": "https://ceredigion.spydus.co.uk/",
+		"spydus": {
+			"url": "https://ceredigion.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
 		"name": "Cheshire East",
 		"code": "E06000049",
 		"catalogueUrl": "https://cheslive.koha-ptfs.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://cheslive.koha-ptfs.co.uk/"
 		}
 	},
@@ -371,7 +338,7 @@
 		"name": "Cheshire West and Chester",
 		"code": "E06000050",
 		"catalogueUrl": "https://cheslive.koha-ptfs.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://cheslive.koha-ptfs.co.uk/"
 		}
 	},
@@ -381,30 +348,27 @@
 		"catalogueUrl": "https://col.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://col.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "Clackmannanshire",
 		"code": "S12000005",
 		"catalogueUrl": "https://clacks.koha-ptfs.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://clacks.koha-ptfs.co.uk/"
 		}
 	},
 	{
 		"name": "Conwy",
 		"code": "W06000003",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/conwy_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/conwy_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://conwy.spydus.co.uk/",
+		"spydus": {
+			"url": "https://conwy.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -424,10 +388,10 @@
 		"catalogueUrl": "https://librarycatalogue.coventry.gov.uk/",
 		"arenaV7": {
 			"url": "https://librarycatalogue.coventry.gov.uk/",
-			"organisationName": "Coventry",
 			"organisationId": "AUKCOVENTRY|1",
 			"arenaName": "AUKCOVENTRY",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"organisationName": "Coventry"
 		}
 	},
 	{
@@ -436,17 +400,17 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/croydon/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/croydon/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
-		"name": "Cumbria",
-		"code": "E10000006",
+		"name": "Cumberland",
+		"code": "E06000063",
 		"catalogueUrl": "https://cwflibraries.org.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://cwflibraries.org.uk/"
 		}
 	},
@@ -456,57 +420,52 @@
 		"catalogueUrl": "https://www2.darlington.gov.uk/web/arena/",
 		"arenaV7": {
 			"url": "https://www2.darlington.gov.uk/web/arena/",
-			"organisationName": "Darlington",
 			"organisationId": "AUK000023|0",
 			"arenaName": "AUK000023",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"organisationName": "Darlington"
 		}
 	},
 	{
 		"name": "Sir Ddinbych - Denbighshire",
 		"code": "W06000004",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/denbighshire_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/denbighshire_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://denbighshire.spydus.co.uk/",
+		"spydus": {
+			"url": "https://denbighshire.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
 		"name": "Derby City",
 		"code": "E06000015",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/derby/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/derby/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://derby.arena.axiell.com/",
+		"arenaV7": {
+			"url": "https://derby.arena.axiell.com/",
+			"organisationId": "AUKEMLIBS|1",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
 		"name": "Derbyshire",
 		"code": "E10000007",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/derbyshire/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/derbyshire/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://libraries.derbyshire.gov.uk/",
+		"arenaV7": {
+			"url": "https://libraries.derbyshire.gov.uk/",
+			"organisationId": "AUKEMLIBS|2",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
 		"name": "Devon",
 		"code": "E10000008",
-		"catalogueUrl": "https://www.devonlibraries.org.uk/web/arena/",
+		"catalogueUrl": "https://discover.librariesunlimited.org.uk/",
 		"arenaV7": {
-			"url": "https://www.devonlibraries.org.uk/web/arena/",
-			"organisationId": "AUK267001|1",
-			"arenaName": "AUK267001",
-			"advancedUrl": "advanced-search"
+			"url": "https://discover.librariesunlimited.org.uk/",
+			"organisationId": "AUKLIBRARIESUNLIMITED|2",
+			"arenaName": "AUKLIBRARIESUNLIMITED",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -515,7 +474,6 @@
 		"catalogueUrl": "https://library.doncaster.gov.uk/web/arena/",
 		"arenaV7": {
 			"url": "https://library.doncaster.gov.uk/web/arena/",
-			"organisationName": "Doncaster",
 			"organisationId": "AUK000243|1",
 			"arenaName": "AUK000243",
 			"advancedUrl": "extended-search"
@@ -523,12 +481,10 @@
 	},
 	{
 		"name": "Dorset",
-		"code": "E10000009",
+		"code": "E06000059",
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Dorset",
 			"organisationId": "AUKLIBSWEST|4",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -548,7 +504,7 @@
 	{
 		"name": "Dumfries and Galloway",
 		"code": "S12000006",
-		"catalogueUrl": "https://dag.vsmarthosting.net/",
+		"catalogueUrl": "https://dag.vsmarthosting.net/iguana/",
 		"iguana": {
 			"url": "https://dag.vsmarthosting.net/iguana/",
 			"database": "1_STOCK"
@@ -576,11 +532,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/ealing/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/ealing/",
-			"libraryNameFilter": "Ealing",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true?d=ent://SD_ILS/0/SD_ILS:418188~~0",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true?d=ent://SD_ILS/0/SD_ILS:418188~~0",
+			"libraryNameFilter": "Ealing"
 		}
 	},
 	{
@@ -589,19 +545,18 @@
 		"catalogueUrl": "https://ealt.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://ealt.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailitemstable_0.webservicefieldsajax:lookuptitleinfo/detailItemsDiv0/ent:[ITEMID]/ILS/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"SHELVES",
 				"RESERVES"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "East Dunbartonshire",
 		"code": "S12000045",
 		"catalogueUrl": "https://edlc.koha-ptfs.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://edlc.koha-ptfs.co.uk/"
 		}
 	},
@@ -624,13 +579,12 @@
 	{
 		"name": "East Riding of Yorkshire",
 		"code": "E06000011",
-		"catalogueUrl": "https://library.eastriding.gov.uk/web/arena/",
+		"catalogueUrl": "https://library.eastriding.gov.uk/",
 		"arenaV7": {
-			"url": "https://library.eastriding.gov.uk/web/arena/",
+			"url": "https://library.eastriding.gov.uk/",
 			"organisationId": "AUK000205|1",
 			"arenaName": "AUK000205",
-			"advancedUrl": "extended-search",
-			"signupUrl": "https://library.eastriding.gov.uk/protected/join-the-library"
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -658,11 +612,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/enfield/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/enfield/",
-			"libraryNameFilter": "Enfield",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Enfield"
 		}
 	},
 	{
@@ -671,10 +625,10 @@
 		"catalogueUrl": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/essex/",
 		"enterprise": {
 			"url": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/essex/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -696,13 +650,10 @@
 	{
 		"name": "Sir y Fflint - Flintshire",
 		"code": "W06000005",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/flintshire_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/flintshire_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://gwella.spydus.co.uk/",
+		"spydus": {
+			"url": "https://gwella.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -722,10 +673,10 @@
 		"catalogueUrl": "https://libcat.csglasgow.org/web/arena/",
 		"arenaV7": {
 			"url": "https://libcat.csglasgow.org/web/arena/",
-			"organisationName": "Glasgow",
 			"organisationId": "AUK000048|1",
 			"arenaName": "AUK000048",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"organisationName": "Glasgow"
 		}
 	},
 	{
@@ -749,26 +700,23 @@
 	},
 	{
 		"name": "Guernsey",
-		"code": "X000000GN",
+		"code": "",
 		"catalogueUrl": "https://www.catalogue.library.gg/",
 		"arenaV7": {
 			"url": "https://www.catalogue.library.gg/",
-			"organisationName": "Guernsey",
 			"organisationId": "AUKGUERNSEY|1",
 			"arenaName": "AUKGUERNSEY",
-			"advancedUrl": "extended-search"
+			"advancedUrl": "extended-search",
+			"organisationName": "Guernsey"
 		}
 	},
 	{
 		"name": "Gwynedd",
 		"code": "W06000002",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/gwynedd_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/gwynedd_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://gwynedd.spydus.co.uk/",
+		"spydus": {
+			"url": "https://gwynedd.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -777,20 +725,19 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/hackney/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/hackney/",
-			"libraryNameFilter": "Hackney",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Hackney"
 		}
 	},
 	{
 		"name": "Halton",
 		"code": "E06000006",
-		"catalogueUrl": "https://halton.aspendiscovery.co.uk/",
+		"catalogueUrl": "https://hpl.koha-ptfs.co.uk/",
 		"kohaV22": {
-			"url": "https://halton.aspendiscovery.co.uk/",
-			"librariesUrl": "https://halton.aspendiscovery.co.uk/AJAX/JSON?method=getHoursAndLocations"
+			"url": "https://hpl.koha-ptfs.co.uk/"
 		}
 	},
 	{
@@ -799,10 +746,10 @@
 		"catalogueUrl": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/lbhf/",
 		"enterprise": {
 			"url": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/lbhf/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -819,11 +766,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/haringey/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/haringey/",
-			"libraryNameFilter": "Haringey",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Haringey"
 		}
 	},
 	{
@@ -832,11 +779,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/harrow/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/harrow/",
-			"libraryNameFilter": "Harrow",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Harrow"
 		}
 	},
 	{
@@ -853,11 +800,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/havering/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/havering/",
-			"libraryNameFilter": "Havering",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Havering"
 		}
 	},
 	{
@@ -893,11 +840,10 @@
 		"catalogueUrl": "http://hldn.ent.sirsidynix.net.uk/client/en_GB/public/",
 		"enterprise": {
 			"url": "http://hldn.ent.sirsidynix.net.uk/client/en_GB/public/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -906,11 +852,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/hounslow/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/hounslow/",
-			"libraryNameFilter": "Hounslow",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Hounslow"
 		}
 	},
 	{
@@ -919,11 +865,10 @@
 		"catalogueUrl": "https://hull.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://hull.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
-				"Item on shelves"
-			]
+				"In stock"
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -955,7 +900,7 @@
 	},
 	{
 		"name": "Jersey",
-		"code": "X000000JR",
+		"code": "",
 		"catalogueUrl": "https://prism.librarymanagementcloud.co.uk/jersey/",
 		"prism": {
 			"url": "https://prism.librarymanagementcloud.co.uk/jersey/",
@@ -967,13 +912,9 @@
 	{
 		"name": "Kensington and Chelsea",
 		"code": "E09000020",
-		"catalogueUrl": "https://trib.ent.sirsidynix.net.uk/client/en_GB/rbkc/",
-		"enterprise": {
-			"url": "https://trib.ent.sirsidynix.net.uk/client/en_GB/rbkc/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://libraries.rbkc.gov.uk/",
+		"kohaV22": {
+			"url": "https://libraries.rbkc.gov.uk/"
 		}
 	},
 	{
@@ -990,10 +931,10 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/kingston/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/kingston/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -1002,18 +943,17 @@
 		"catalogueUrl": "http://kir.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "http://kir.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "Knowsley",
 		"code": "E08000011",
 		"catalogueUrl": "https://catalogue.knowsley.gov.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://catalogue.knowsley.gov.uk/"
 		}
 	},
@@ -1045,7 +985,6 @@
 		"catalogueUrl": "https://leeds.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://leeds.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
 			]
@@ -1054,25 +993,23 @@
 	{
 		"name": "Leicester City",
 		"code": "E06000016",
-		"catalogueUrl": "https://bookfinder.leicester.gov.uk/web/arena/",
+		"catalogueUrl": "https://bookfinder.leicester.gov.uk/",
 		"arenaV7": {
-			"url": "https://bookfinder.leicester.gov.uk/web/arena/",
-			"organisationName": "Leicester City",
+			"url": "https://bookfinder.leicester.gov.uk/",
 			"organisationId": "AUK000201|1",
 			"arenaName": "AUK000201",
-			"advancedUrl": "advanced-search"
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
 		"name": "Leicestershire",
 		"code": "E10000018",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/leics/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/leics/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://leicestershire.arena.axiell.com/",
+		"arenaV7": {
+			"url": "https://leicestershire.arena.axiell.com/",
+			"organisationId": "AUKEMLIBS|5",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -1081,11 +1018,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/lewisham/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/lewisham/",
-			"libraryNameFilter": "Lewisham",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Lewisham"
 		}
 	},
 	{
@@ -1138,12 +1075,10 @@
 	{
 		"name": "Merthyr Tudful - Merthyr Tydfil",
 		"code": "W06000024",
-		"catalogueUrl": "https://prism.librarymanagementcloud.co.uk/merthyr/",
-		"prism": {
-			"url": "https://prism.librarymanagementcloud.co.uk/merthyr/",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://merthyr.spydus.co.uk/",
+		"spydus": {
+			"url": "https://merthyr.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1182,37 +1117,27 @@
 	{
 		"name": "Sir Fynwy - Monmouthshire",
 		"code": "W06000021",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/mmou_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/mmou_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://monmouthshire.spydus.co.uk/",
+		"spydus": {
+			"url": "https://monmouthshire.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
 		"name": "Moray",
 		"code": "S12000020",
-		"catalogueUrl": "https://prism.librarymanagementcloud.co.uk/moray/",
-		"prism": {
-			"url": "https://prism.librarymanagementcloud.co.uk/moray/",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://moraylibraries.spydus.co.uk/",
+		"spydus": {
+			"url": "https://moraylibraries.spydus.co.uk/"
 		}
 	},
 	{
 		"name": "Castell-nedd Port Talbot - Neath Port Talbot",
 		"code": "W06000012",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/npt_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/npt_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://npt.spydus.co.uk/",
+		"spydus": {
+			"url": "https://npt.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1229,23 +1154,20 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/newham/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/newham/",
-			"libraryNameFilter": "Newham",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Newham"
 		}
 	},
 	{
 		"name": "Casnewydd - Newport",
 		"code": "W06000022",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/newport_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/newport_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://newport.spydus.co.uk/",
+		"spydus": {
+			"url": "https://newport.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1270,10 +1192,10 @@
 		"catalogueUrl": "https://www.lincsinspirelibraries.com/web/arena/",
 		"arenaV7": {
 			"url": "https://www.lincsinspirelibraries.com/web/arena/",
-			"organisationName": "NELC Libraries",
 			"organisationId": "AUK000252|1",
 			"arenaName": "AUK000252",
-			"advancedUrl": "advanced-search"
+			"advancedUrl": "advanced-search",
+			"organisationName": "NELC Libraries"
 		}
 	},
 	{
@@ -1287,9 +1209,9 @@
 	{
 		"name": "North Lincolnshire",
 		"code": "E06000013",
-		"catalogueUrl": "https://www.opac.northlincs.gov.uk/web/arena/",
+		"catalogueUrl": "https://www.opac.northlincs.gov.uk/",
 		"arenaV7": {
-			"url": "https://www.opac.northlincs.gov.uk/web/arena/",
+			"url": "https://www.opac.northlincs.gov.uk/",
 			"organisationId": "AUK000221|0",
 			"arenaName": "AUK000221",
 			"advancedUrl": "extended-search"
@@ -1301,8 +1223,6 @@
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "North Somerset",
 			"organisationId": "AUKLIBSWEST|5",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -1321,22 +1241,20 @@
 	},
 	{
 		"name": "North Yorkshire",
-		"code": "E10000023",
-		"catalogueUrl": "https://prism.librarymanagementcloud.co.uk/northyorkshire/",
-		"prism": {
-			"url": "https://prism.librarymanagementcloud.co.uk/northyorkshire/",
-			"available": [
-				"Available"
-			]
+		"code": "E06000065",
+		"catalogueUrl": "https://nylib.spydus.co.uk/",
+		"spydus": {
+			"url": "https://nylib.spydus.co.uk/",
+			"mode": "OPAC",
+			"catalogueReference": "COMB_WRK"
 		}
 	},
 	{
-		"name": "Northamptonshire",
-		"code": "E10000021",
-		"catalogueUrl": "https://www.librarycatalogue.northamptonshire.gov.uk/web/arena/",
+		"name": "North Northamptonshire",
+		"code": "E06000061",
+		"catalogueUrl": "https://www.librarycatalogue.northamptonshire.gov.uk/",
 		"arenaV7": {
-			"url": "https://www.librarycatalogue.northamptonshire.gov.uk/web/arena/",
-			"organisationName": "Northamptonshire",
+			"url": "https://www.librarycatalogue.northamptonshire.gov.uk/",
 			"organisationId": "AUK000256|1",
 			"arenaName": "AUK000256",
 			"advancedUrl": "extended-search"
@@ -1353,37 +1271,39 @@
 	{
 		"name": "Nottingham City",
 		"code": "E06000018",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/nottcity/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/nottcity/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				""
-			]
+		"catalogueUrl": "https://catalogue.nottinghamcitylibraries.co.uk/",
+		"arenaV8": {
+			"url": "https://catalogue.nottinghamcitylibraries.co.uk/",
+			"organisationId": "AUKEMLIBS|6",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search",
+			"multipleOrganisations": true,
+			"searchType": "Keyword"
 		}
 	},
 	{
 		"name": "Nottinghamshire",
 		"code": "E10000024",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/nelib/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/nelib/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				""
-			]
+		"catalogueUrl": "https://nottslibraries.inspireculture.org.uk/",
+		"arenaV8": {
+			"url": "https://nottslibraries.inspireculture.org.uk/",
+			"organisationId": "AUKEMLIBS|4",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search",
+			"organisationName": "Inspire",
+			"multipleOrganisations": true,
+			"searchType": "Keyword"
 		}
 	},
 	{
 		"name": "Northern Ireland",
-		"code": "X000000NI",
+		"code": "",
 		"catalogueUrl": "https://catalogue.librariesni.org.uk/",
 		"arenaV7": {
 			"url": "https://catalogue.librariesni.org.uk/",
-			"organisationName": "Libraries NI",
+			"organisationId": "AUKLNI|1",
 			"arenaName": "AUKLNI",
-			"advancedUrl": "extended-search",
-			"signupUrl": "https://www.librariesni.org.uk/becoming-a-member/"
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -1416,10 +1336,9 @@
 	{
 		"name": "Sir Benfro - Pembrokeshire",
 		"code": "W06000009",
-		"catalogueUrl": "https://libraries.pembrokeshire.gov.uk/",
-		"iguana": {
-			"url": "https://libraries.pembrokeshire.gov.uk/iguana/",
-			"database": "1_STOCK"
+		"catalogueUrl": "https://pembrokeshire.spydus.co.uk/",
+		"spydus": {
+			"url": "https://pembrokeshire.spydus.co.uk/"
 		}
 	},
 	{
@@ -1450,19 +1369,6 @@
 		}
 	},
 	{
-		"name": "Poole",
-		"code": "E06000029",
-		"catalogueUrl": "https://www.librarieswest.org.uk/",
-		"arenaV7": {
-			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Bournemouth, Christchurch & Poole",
-			"organisationId": "AUKLIBSWEST|2",
-			"arenaName": "AUKLIBSWEST",
-			"advancedUrl": "extended-search"
-		}
-	},
-	{
 		"name": "Portsmouth",
 		"code": "E06000044",
 		"catalogueUrl": "https://portsmouth.spydus.co.uk/",
@@ -1473,13 +1379,10 @@
 	{
 		"name": "Powys",
 		"code": "W06000023",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/powys_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/powys_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://powys.spydus.co.uk/",
+		"spydus": {
+			"url": "https://powys.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1496,18 +1399,18 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/redbridge/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/redbridge/",
-			"libraryNameFilter": "Redbridge",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Redbridge"
 		}
 	},
 	{
 		"name": "Redcar and Cleveland",
 		"code": "E06000003",
 		"catalogueUrl": "https://libraries.redcar-cleveland.gov.uk/web/arena/",
-		"arenaV6": {
+		"arenaV7": {
 			"url": "https://libraries.redcar-cleveland.gov.uk/web/arena/",
 			"organisationId": "AUK000215|1",
 			"arenaName": "AUK000215",
@@ -1517,7 +1420,7 @@
 	{
 		"name": "Renfrewshire",
 		"code": "S12000038",
-		"catalogueUrl": "https://libcat.renfrewshire.gov.uk/",
+		"catalogueUrl": "https://libcat.renfrewshire.gov.uk/iguana/",
 		"iguana": {
 			"url": "https://libcat.renfrewshire.gov.uk/iguana/",
 			"database": "1"
@@ -1526,13 +1429,10 @@
 	{
 		"name": "Rhondda Cynon Taf",
 		"code": "W06000016",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/rct_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/rct_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://rctcbc.spydus.co.uk/",
+		"spydus": {
+			"url": "https://rctcbc.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1557,22 +1457,21 @@
 		"catalogueUrl": "https://rotherham.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://rotherham.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "Rutland",
 		"code": "E06000017",
-		"catalogueUrl": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/rutland/",
-		"enterprise": {
-			"url": "https://emlib.ent.sirsidynix.net.uk/client/en_GB/rutland/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://rutland.arena.axiell.com/",
+		"arenaV7": {
+			"url": "https://rutland.arena.axiell.com/",
+			"organisationId": "AUKEMLIBS|7",
+			"arenaName": "AUKEMLIBS",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -1616,10 +1515,10 @@
 		"catalogueUrl": "https://library.sheffield.gov.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://library.sheffield.gov.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -1660,12 +1559,10 @@
 	},
 	{
 		"name": "Somerset",
-		"code": "E10000027",
+		"code": "E06000066",
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "Somerset",
 			"organisationId": "AUKLIBSWEST|6",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -1674,9 +1571,9 @@
 	{
 		"name": "South Ayrshire",
 		"code": "S12000028",
-		"catalogueUrl": "https://sayrc.eu.iiivega.com/",
+		"catalogueUrl": "https://library.south-ayrshire.gov.uk/",
 		"vega": {
-			"domain": "sayrc.eu.iiivega.com"
+			"domain": "library.south-ayrshire.gov.uk"
 		}
 	},
 	{
@@ -1685,8 +1582,6 @@
 		"catalogueUrl": "https://www.librarieswest.org.uk/",
 		"arenaV7": {
 			"url": "https://www.librarieswest.org.uk/",
-			"isbnAlias": "number",
-			"organisationName": "South Gloucestershire",
 			"organisationId": "AUKLIBSWEST|7",
 			"arenaName": "AUKLIBSWEST",
 			"advancedUrl": "extended-search"
@@ -1716,16 +1611,7 @@
 		"code": "E06000045",
 		"catalogueUrl": "https://southampton.spydus.co.uk/",
 		"spydus": {
-			"url": "https://southampton.spydus.co.uk/",
-			"branches": [
-				"Central Library",
-				"Bitterne Library",
-				"Lordshill Library",
-				"Portswood Library",
-				"Shirley Library",
-				"Woolston Library",
-				"BIPC Southampton"
-			]
+			"url": "https://southampton.spydus.co.uk/"
 		}
 	},
 	{
@@ -1748,7 +1634,7 @@
 		"name": "St Helens",
 		"code": "E08000013",
 		"catalogueUrl": "https://sthlibraries.koha-ptfs.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://sthlibraries.koha-ptfs.co.uk/"
 		}
 	},
@@ -1758,7 +1644,6 @@
 		"catalogueUrl": "https://stafford.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://stafford.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
 			]
@@ -1791,7 +1676,7 @@
 	{
 		"name": "Stoke on Trent",
 		"code": "E06000021",
-		"catalogueUrl": "https://librariesonline.stoke.gov.uk/",
+		"catalogueUrl": "https://librariesonline.stoke.gov.uk/iguana/",
 		"iguana": {
 			"url": "https://librariesonline.stoke.gov.uk/iguana/",
 			"database": "1"
@@ -1808,13 +1693,10 @@
 	{
 		"name": "Sunderland",
 		"code": "E08000024",
-		"catalogueUrl": "https://libraries.sunderland.gov.uk/client/en_GB/default/",
-		"enterprise": {
-			"url": "https://libraries.sunderland.gov.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://libraries.culturehousesunderland.com/",
+		"luci": {
+			"url": "https://libraries.culturehousesunderland.com/",
+			"home": "bookshelf"
 		}
 	},
 	{
@@ -1823,11 +1705,11 @@
 		"catalogueUrl": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/surrey/",
 		"enterprise": {
 			"url": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/surrey/",
-			"libraryNameFilter": "Surrey",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Surrey"
 		}
 	},
 	{
@@ -1842,13 +1724,10 @@
 	{
 		"name": "Abertawe - Swansea",
 		"code": "W06000011",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/swan_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/swan_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://swansea.spydus.co.uk/",
+		"spydus": {
+			"url": "https://swansea.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1873,11 +1752,10 @@
 		"catalogueUrl": "https://library.telford.gov.uk/web/arena/",
 		"arenaV7": {
 			"url": "https://library.telford.gov.uk/web/arena/",
-			"organisationName": "wrekin",
 			"organisationId": "AUK000032|0",
 			"arenaName": "AUK000032",
 			"advancedUrl": "extended-search",
-			"signupUrl": "https://library.telford.gov.uk/web/arena/self-registration"
+			"organisationName": "wrekin"
 		}
 	},
 	{
@@ -1886,33 +1764,30 @@
 		"catalogueUrl": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/thurrock/",
 		"enterprise": {
 			"url": "https://tlc.ent.sirsidynix.net.uk/client/en_GB/thurrock/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"In stock"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "Torbay",
 		"code": "E06000027",
-		"catalogueUrl": "https://www.torbaylibraries.org.uk/web/arena/",
+		"catalogueUrl": "https://discover.librariesunlimited.org.uk/",
 		"arenaV7": {
-			"url": "https://www.torbaylibraries.org.uk/web/arena/",
-			"organisationId": "AUK267001|2",
-			"arenaName": "AUK267001",
-			"advancedUrl": "advanced-search"
+			"url": "https://discover.librariesunlimited.org.uk/",
+			"organisationId": "AUKLIBRARIESUNLIMITED|2",
+			"arenaName": "AUKLIBRARIESUNLIMITED",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
 		"name": "Tor-faen - Torfaen",
 		"code": "W06000020",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/tor_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/tor_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://torfaen.spydus.co.uk/",
+		"spydus": {
+			"url": "https://torfaen.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1921,11 +1796,11 @@
 		"catalogueUrl": "https://llc.ent.sirsidynix.net.uk/client/en_GB/tower-hamlets/",
 		"enterprise": {
 			"url": "https://llc.ent.sirsidynix.net.uk/client/en_GB/tower-hamlets/",
-			"libraryNameFilter": "Tower Hamlets",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"libraryNameFilter": "Tower Hamlets"
 		}
 	},
 	{
@@ -1939,13 +1814,10 @@
 	{
 		"name": "Bro Morgannwg - the Vale of Glamorgan",
 		"code": "W06000014",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/vog_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/vog_en/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://valeofglamorgan.spydus.co.uk/",
+		"spydus": {
+			"url": "https://valeofglamorgan.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
@@ -1954,11 +1826,10 @@
 		"catalogueUrl": "https://wakefield.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://wakefield.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"libraryNameFilter": "Wakefield",
 			"available": [
 				"Available"
-			]
+			],
+			"libraryNameFilter": "Wakefield"
 		}
 	},
 	{
@@ -1996,7 +1867,7 @@
 		"name": "Warrington",
 		"code": "E06000007",
 		"catalogueUrl": "https://libonline.livewirewarrington.co.uk/",
-		"kohaV20": {
+		"kohaV22": {
 			"url": "https://libonline.livewirewarrington.co.uk/"
 		}
 	},
@@ -2004,9 +1875,11 @@
 		"name": "Warwickshire",
 		"code": "E10000031",
 		"catalogueUrl": "https://library.warwickshire.gov.uk/",
-		"iguana": {
-			"url": "https://library.warwickshire.gov.uk/iguana/",
-			"database": "1"
+		"arenaV7": {
+			"url": "https://library.warwickshire.gov.uk/",
+			"organisationId": "AUKWARWICKSHIRE|1",
+			"arenaName": "AUKWARWICKSHIRE",
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -2020,14 +1893,9 @@
 	{
 		"name": "West Dunbartonshire",
 		"code": "S12000039",
-		"catalogueUrl": "http://wd.ent.sirsidynix.net.uk/client/wd/",
-		"enterprise": {
-			"url": "http://wd.ent.sirsidynix.net.uk/client/wd/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailitemstable_0.webservicefieldsajax:lookuptitleinfo/detailItemsDiv0/ent:[ITEMID]/ILS/true/true",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://westdun.spydus.co.uk/",
+		"spydus": {
+			"url": "https://westdun.spydus.co.uk/"
 		}
 	},
 	{
@@ -2036,10 +1904,10 @@
 		"catalogueUrl": "https://wlcls.ent.sirsidynix.net.uk/client/en_GB/default/",
 		"enterprise": {
 			"url": "https://wlcls.ent.sirsidynix.net.uk/client/en_GB/default/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"AVAILABLE"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
@@ -2048,30 +1916,45 @@
 		"catalogueUrl": "https://arena.westsussex.gov.uk/web/arena/",
 		"arenaV7": {
 			"url": "https://arena.westsussex.gov.uk/web/arena/",
-			"organisationName": "West Sussex Libraries",
 			"organisationId": "AUK000038|1",
 			"arenaName": "AUK000038",
+			"advancedUrl": "extended-search",
+			"organisationName": "West Sussex Libraries"
+		}
+	},
+	{
+		"name": "West Northamptonshire",
+		"code": "E06000062",
+		"catalogueUrl": "https://www.librarycatalogue.northamptonshire.gov.uk/",
+		"arenaV7": {
+			"url": "https://www.librarycatalogue.northamptonshire.gov.uk/",
+			"organisationId": "AUK000256|1",
+			"arenaName": "AUK000256",
 			"advancedUrl": "extended-search"
 		}
 	},
 	{
 		"name": "Western Isles",
 		"code": "S12000013",
-		"catalogueUrl": "https://wi.koha-ptfs.co.uk/",
-		"kohaV20": {
-			"url": "https://wi.koha-ptfs.co.uk/"
+		"catalogueUrl": "https://www.wilibraries.org.uk/",
+		"kohaV22": {
+			"url": "https://www.wilibraries.org.uk/"
 		}
 	},
 	{
 		"name": "Westminster",
 		"code": "E09000033",
-		"catalogueUrl": "https://elibrary.westminster.gov.uk/client/en_GB/wcc/",
-		"enterprise": {
-			"url": "https://elibrary.westminster.gov.uk/client/en_GB/wcc/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"In stock"
-			]
+		"catalogueUrl": "https://libraries.westminster.gov.uk/",
+		"kohaV22": {
+			"url": "https://libraries.westminster.gov.uk/"
+		}
+	},
+	{
+		"name": "Westmorland and Furness",
+		"code": "E06000064",
+		"catalogueUrl": "https://cwflibraries.org.uk/",
+		"kohaV22": {
+			"url": "https://cwflibraries.org.uk/"
 		}
 	},
 	{
@@ -2085,13 +1968,12 @@
 	{
 		"name": "Wiltshire",
 		"code": "E06000054",
-		"catalogueUrl": "https://libraries.wiltshire.gov.uk/web/arena/",
-		"arenaV6": {
-			"url": "https://libraries.wiltshire.gov.uk/web/arena/",
-			"organisationName": "Wiltshire Libraries",
+		"catalogueUrl": "https://libraries.wiltshire.gov.uk/",
+		"arenaV7": {
+			"url": "https://libraries.wiltshire.gov.uk/",
 			"organisationId": "AUK000040|1",
 			"arenaName": "AUK000040",
-			"advancedUrl": "advanced-search"
+			"advancedUrl": "extended-search"
 		}
 	},
 	{
@@ -2138,34 +2020,31 @@
 		"catalogueUrl": "https://wcc.ent.sirsidynix.net.uk/client/en_GB/wcc/",
 		"enterprise": {
 			"url": "https://wcc.ent.sirsidynix.net.uk/client/en_GB/wcc/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
 			"available": [
 				"Available"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	},
 	{
 		"name": "Wrecsam - Wrexham",
 		"code": "W06000006",
-		"catalogueUrl": "https://wales.ent.sirsidynix.net.uk/client/en_GB/wrexham_en/",
-		"enterprise": {
-			"url": "https://wales.ent.sirsidynix.net.uk/client/en_GB/wrexham_en/",
-			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
-			"available": [
-				"Available"
-			]
+		"catalogueUrl": "https://wrexham.spydus.co.uk/",
+		"spydus": {
+			"url": "https://wrexham.spydus.co.uk/",
+			"mode": "OPAC"
 		}
 	},
 	{
 		"name": "York City",
 		"code": "E06000014",
-		"catalogueUrl": "https://cyc.sdp.sirsidynix.net.uk/client/en_GB/default/",
+		"catalogueUrl": "https://catalogue.exploreyork.org.uk/client/en_GB/default/",
 		"enterprise": {
-			"url": "https://cyc.sdp.sirsidynix.net.uk/client/en_GB/default/",
-			"titleDetailUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true",
+			"url": "https://catalogue.exploreyork.org.uk/client/en_GB/default/",
 			"available": [
 				"On the shelf"
-			]
+			],
+			"availabilityUrl": "search/detailnonmodal.detail.detailavailabilityaccordions:lookuptitleinfo/ent:[ITEMID]/ILS/0/true/true"
 		}
 	}
 ]

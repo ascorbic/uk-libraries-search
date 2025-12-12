@@ -7,7 +7,7 @@ const folder = `${__dirname}/../data/iguana`;
 const services = new Services();
 
 test('Gets Libraries', async () => {
-    const service = 'Sir Benfro - Pembrokeshire';
+    const service = 'Dumfries and Galloway';
     const client = new ProxymanHttpClient(`${folder}/pembs-libraries.proxymanlogv2`);
     const impl = new IguanaImplementation(client);
     const result = await impl.getLibraries(services.getService(service));
@@ -16,7 +16,7 @@ test('Gets Libraries', async () => {
 });
 
 test('Gets Books', async () => {
-    const service = 'Sir Benfro - Pembrokeshire';
+    const service = 'Dumfries and Galloway';
     const client = new ProxymanHttpClient(`${folder}/pembs-search.proxymanlogv2`);
     const impl = new IguanaImplementation(client);
     const result = await impl.getBooks(services.getService(service), [

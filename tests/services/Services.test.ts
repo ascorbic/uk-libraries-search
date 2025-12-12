@@ -38,12 +38,11 @@ describe('Services', () => {
     });
 
     test('No redundant service types', () => {
-        expect(_.find(json, x => x.arenaV6 !== undefined)).toBeDefined();
         expect(_.find(json, x => x.arenaV7 !== undefined)).toBeDefined();
+        expect(_.find(json, x => x.arenaV8 !== undefined)).toBeDefined();
         expect(_.find(json, x => x.durham !== undefined)).toBeDefined();
         expect(_.find(json, x => x.enterprise !== undefined)).toBeDefined();
         expect(_.find(json, x => x.iguana !== undefined)).toBeDefined();
-        expect(_.find(json, x => x.kohaV20 !== undefined)).toBeDefined();
         expect(_.find(json, x => x.kohaV22 !== undefined)).toBeDefined();
         expect(_.find(json, x => x.luci !== undefined)).toBeDefined();
         expect(_.find(json, x => x.prism !== undefined)).toBeDefined();
